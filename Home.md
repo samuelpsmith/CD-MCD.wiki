@@ -8,5 +8,7 @@ This wiki is a series of linked markdown documents that give information about t
 
 ### Standard Operating Procedures
 
+[Standard Operating Procedures Link](https://github.com/samuelpsmith/CD-MCD/wiki/Standard-Operating-Procedures)
+
 ### Data Proccessing
 
