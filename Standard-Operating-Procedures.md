@@ -18,6 +18,7 @@ Testing Connectivity of Components.
 3. Run Zurich Instruments LabOne. Plotter can help verify connectivity. You should see data streaming even if it is very small signal (~nV). 
 
 Using LabView Software:
+1. Set PEM to COM1. 
 1. Click Run.
 2. Select folder for files.
 3. Give a unique name. Non-unique names will overwrite files. 
