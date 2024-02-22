@@ -1,4 +1,4 @@
-#Standard Operating Procedures
+
 
 ### Magnetic Circular Dichroism
 Set-up:
