@@ -21,7 +21,7 @@ A careful review of the absorptivity of ZnTPP, a common standard.
 Dissertation including details about initial construction and validation of UNM MCD.
 [Turner, Emigdio E.. "Methods of Magneto-optical Spectroscopy and Analysis for Porphyrins and Polymer Thin-films." (2023).](https://digitalrepository.unm.edu/chem_etds/198/)
 
-[Drake, Polarisation modulation-the measurement of linear and circular dichroism](10.1088/0022-3735/19/3/002)
+Discussion of Instrumentation. [Drake, Polarisation modulation-the measurement of linear and circular dichroism](https://iopscience.iop.org/article/10.1088/0022-3735/19/3/002)
 
 
 
