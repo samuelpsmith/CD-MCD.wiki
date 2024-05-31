@@ -19,6 +19,7 @@
 9. Test software connectivity of PEM, monochromator and lock-in amplifiers.
 
 ### Testing Connectivity of Components.
+NOTE: If the MCD_automatedcollector is running, testing connectivity may interrupt the software's control over the component. Do not run this at the same time. 
 1. Run CM-CDemo as administrator. This is a sample program written to communicate with the monochromator. Set port to COM4. You may test setting to a visible wavelength like 530nm. Use EXIT to exit program. Do not X the window. 
 2. Run PEM control software. Click update frequency. It should display 50050 Hz. 
 3. Run Zurich Instruments LabOne. Plotter can help verify connectivity. You should see data streaming even if it is very small signal (~nV).
